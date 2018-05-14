@@ -23,7 +23,7 @@ static domain_name_servers=192.168.x.1
    * Enable Port Forwarding
 * It would look something like this for a Cisco router:
 
-![router_port_forwarding](/media/router_port_forwarding.jpg?raw=true "Router Port Forwarding")
+![router_port_forwarding](https://github.com/ajboloor/picar-server/blob/master/media/router_port_forwarding.jpg?raw=true?raw=true "Router Port Forwarding")
 3. Now fetch the global IP address:
 ```
 curl ifconfig.me
