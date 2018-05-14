@@ -29,5 +29,6 @@ static domain_name_servers=192.168.x.1
 curl ifconfig.me
 ```
 The output will be of the form x.x.x.x; remember this IP.
+
 ---
 ### Password-less login
